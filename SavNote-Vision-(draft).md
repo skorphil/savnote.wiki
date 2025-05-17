@@ -1,5 +1,3 @@
-# SavNote Vision (draft)
-
 ## Problem statement
 Gaining clear **control over personal savings is difficult** because assets are often fragmented across various storage locations (banks, crypto wallets, cash, etc.), held in multiple currencies, and distributed among different countries. This makes it challenging to quickly answer questions like, "What is my total wealth right now?" or "How much has my wealth increased this year?".
 

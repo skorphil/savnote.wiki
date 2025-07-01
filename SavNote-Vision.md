@@ -31,8 +31,14 @@ Open-source and built on cross-platform framework empowering anyone to customize
 
 
 ## Roadmap
+https://github.com/skorphil/savnote/milestones
+
+v0.0.5 [RELEASED](https://github.com/skorphil/savnote/releases/tag/0.5.0):
+- Developer preview with minimal features to demonstrate an app
+
 v1.0.0: 
 - Core features (create, edit records)
+- encryption
 - basic widgets (Savings trend)
 
 v2.0.0: 

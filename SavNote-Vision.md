@@ -43,6 +43,7 @@ v1.0.0:
 
 v2.0.0: 
 - Additional widgets (earning to overall assets ratio, distribution per currencies/countries)
+- Independent utility to extract data from savnote's database into json and csv. With decryption. Probably with NodeJs SEA (mac/win/linux)
 
 v3.0.0:
 - Unified interface for creating widgets so users can use their own widgets. 

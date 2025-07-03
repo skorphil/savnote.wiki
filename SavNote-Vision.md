@@ -2,15 +2,17 @@
 Gaining clear **control over personal savings is difficult** because assets are often fragmented across various storage locations (banks, crypto wallets, cash, etc.), held in multiple currencies, and distributed among different countries. This makes it challenging to quickly answer questions like, "What is my total wealth right now?" or "How much has my wealth increased this year?".
 
 Many consumer financial apps are trying to address these issues, but the majority of them focus on logging income and expenses. This is **burdensome process** requiring extra discipline and effort while providing very few insights about overall saving state. 
-On the other hand, the applications, which are automatically gathering data from the banks can lack the support for some banks or crypto wallets or can't track bucks in your piggy bank. This make it **impossible to summarise distributed finance**.
+On the other hand, the applications, which are automatically gathering data from the banks can lack the support for some banks or crypto wallets or can't track bucks in your piggy bank. This make it **impossible to consolidate distributed finance**.
 
+Many proprietary apps tend to store a user's financial data exclusively within their own ecosystems, making it difficult to export or utilize that information outside of the app. This presents a significant challenge because personal financial records are lifelong logs, meaning a user's data often needs to persist far longer than any single application. This highlights a crucial need for design decisions that prioritize long-term accessibility and utility, ensuring data remains available and useful regardless of the original app's longevity or a user's access to it.
 
 ## Vision
-SavNote exists to provide an **effortless and reliable way to track personal distributed finance**:
-- Generic format of records allows to log finance in any *institutions*: banks, brokers, cash, crypto wallets, safe etc. 
-- Users only need to log savings, making daily app usage unnecessary and allowing updates to be made monthly or less often.
+SavNote exists to provide a **timeless** and **convenient** way to **consolidate personal savings** held across multiple countries, brokers, and other financial institutions, giving users a comprehensive overview of their total savings.
 
-It is for those who value financial awareness but don’t want the burden of traditional finance apps.
+SavNote is designed like a digital notepad, letting users easily log savings entries monthly or less frequently, so daily app usage isn't necessary. Its flexible record format means user can track finances from any source—be it banks, brokers, cash, crypto wallets, or even their safe.
+
+SavNote is perfect for anyone seeking a bird's-eye view of their savings over long periods (like quarters or years) without needing to spend much time in the app.
+
 I envision SavNote as a trusted, lightweight tool that remains free, open-source, and adaptable — ensuring anyone can track their savings on their own terms, with full control over their data.
 
 

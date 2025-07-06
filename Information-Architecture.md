@@ -2,29 +2,47 @@
 classDiagram
 direction LR
 Notebook "1" --> "*" Record : contains
-Record "1" --> "1..*" Storage : contains
+Record "1" --> "1..*" Location : contains
 Record "1" --> "1..*" Quote : contains
-Storage "1" --> "*" Position : contains
-Position <|-- Earning : type of
-Position <|-- Liability : type of
+Location "1" --> "*" Account : contains
+
+class Location{
+name
+country
+}
+
+class Account{
+name
+balance
+currency
+earning
+}
 ```
 
 ### Savings Notebook
-(journal, notepad)
-Is a database, where user's savings snapshots are stored. 
+Database, where savings snapshots are stored. 
+
 Rationale for naming: Notebook feels more simple, than journal. `Notebook` feels more persistent and organised than `notepad`. `note*` provides more clear communication and differentiation of the app idea: SavNote - savings notebook.
 
+Alternatives: journal, notepad
 
-### Notebook Record 
-(entry, snapshot)
+### Notebook Record
+Snapshot of a balances for a given date.
 
+Alternatives: entry, snapshot
 
-### Finance Storage
-(custodian, institution)
+### Location
+The institution or physical spot, where `Accounts` are exist.
 
-### Asset (bad term) maybe position or fund
-### Earning asset
-### Liability (debt)
-### Quote
+Examples: "Bank of America", "MetaMask crypto wallet", "Robinhood trading platform", "Pocket", "Safe behind the painting"
+
+Alternatives: custodian, institution, place, storage
+
+### Account
+Actual account or fictional category with monetary value. Can be `non-earning asset`, `earning asset` or `liability` (negative balance). Accounts are inside `Locations`.
+
+Examples: "VISA card", "Loan in the bank", "Broker account", "Cash under the pillow", "Owing to neighbor"
+
+Alternatives: balance, entry, asset/liability
 
 

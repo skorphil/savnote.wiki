@@ -39,7 +39,7 @@ Examples: "Bank of America", "MetaMask crypto wallet", "Robinhood trading platfo
 Alternatives: custodian, institution, place, storage
 
 ### Account
-Actual account or fictional category with monetary value. Can be `non-earning asset`, `earning asset` or `liability` (negative balance). Accounts are inside `Locations`.
+Actual account or fictional category with monetary value. Can be `non-earning` in case of cash or holding on a debit card, `earning` in case of deposit account or holding in stocks or `liability`. Accounts are inside `Locations`.
 
 Examples: "VISA card", "Loan in the bank", "Broker account", "Cash under the pillow", "Owing to neighbor"
 

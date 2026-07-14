@@ -20,6 +20,9 @@ But I wanted to have a single library and similar methods to:
 - manage persistent preferences 
 - manage financial records in-memory. 
 - manage persistent form state
+> After some time I realized that TinyBase creates more problems than it solves. There is no real benefits to store data in-memory with weird sql-like shape. And typings in a tiny base forced me to invent build time schema generators and other weird things. TinyBase now have built-in ways to convert to/from zod, but anyway I think for this specific app, which designed to use relatively small datasets of personal financial records, there is no need to keep things `sql-ish` and it's simpler to use class-based in-memory model and nested or hybrid shape for json persistent storage.
+>
+> So, it is planned to move away from tinybase in the next version
 
 Choose tinybase over pouch-db because PD doesn't have in-memory storage (App needs this for protected financial data). 
 Tinybase makes it possible to avoid redux, use-form-hook etc.

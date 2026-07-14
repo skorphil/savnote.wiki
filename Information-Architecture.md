@@ -2,46 +2,51 @@
 erDiagram
     direction LR
 
-    USER {}
+    USER {
+        uuid   id PK
+    }
     USER_SETTINGS {
-        enum[] counterCurrencies
+        uuid    id PK
+        uuid    userId FK
+        enum[]  counterCurrencies
     }
     NOTEBOOK {
         uuid   id PK
+        uuid   userId FK
         string name
         string baseCurrency
     }
-    RECORD {
+    ENTRY {
         uuid     id PK
         uuid     notebookId FK
         bool     isDraft
         datetime asOfDate
+        datetime createdAt
     }
     RATE {
         uuid    id PK
-        uuid    recordId FK
+        uuid    entryId FK
         string  baseCurrency
         string  counterCurrency
-        decimal value
+        string  value            "high-precision decimal string — never float"
     }
-    LOCATION {
+    PLACE {
         uuid   id PK
         uuid   notebookId FK
         string name
-        enum   category
     }
-    ACCOUNT {
+    ITEM {
         uuid   id PK
-        uuid   locationId FK
+        uuid   placeId FK
         string name
-        string currency
-        enum   type "earningAsset | nonEarningAsset | liability"
+        string currency          "currency code, e.g. btc | usd"
+        enum   type              "earningAsset | nonEarningAsset | liability"
     }
-    ACCOUNT_SNAPSHOT {
+    ITEM_SNAPSHOT {
         uuid    id PK
-        uuid    recordId FK
-        uuid    accountId FK
-        integer balanceMinorUnits
+        uuid    entryId FK
+        uuid    itemId FK
+        string  value            "high-precision decimal string — never float"
     }
     ENCRYPTION_SETTINGS {
         uuid   id PK
@@ -51,18 +56,18 @@ erDiagram
         bool   isEnabled
     }
 
-    USER ||--o{ NOTEBOOK : "owns"
-    USER ||--o{ USER_SETTINGS : "manages"
+    USER ||--o{ NOTEBOOK            : "owns"
+    USER ||--o| USER_SETTINGS       : "has"
 
-    NOTEBOOK ||--o{ RECORD              : "owns"
-    NOTEBOOK ||--o{ LOCATION            : "owns"
+    NOTEBOOK ||--o{ ENTRY               : "owns"
+    NOTEBOOK ||--o{ PLACE               : "owns"
     NOTEBOOK ||--o| ENCRYPTION_SETTINGS : "secured by"
 
-    RECORD   ||--o{ QUOTE              : "captures FX rates"
-    RECORD   ||--o{ ACCOUNT_SNAPSHOT   : "captures"
+    ENTRY ||--o{ RATE          : "captures FX rates"
+    ENTRY ||--o{ ITEM_SNAPSHOT : "captures"
 
-    LOCATION ||--o{ ACCOUNT            : "groups"
-    ACCOUNT  ||--o{ ACCOUNT_SNAPSHOT   : "measured by"
+    PLACE ||--o{ ITEM          : "groups"
+    ITEM  ||--o{ ITEM_SNAPSHOT : "measured by"
 ```
 
 ### Notebook

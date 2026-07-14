@@ -17,12 +17,12 @@ erDiagram
         bool     isDraft
         datetime asOfDate
     }
-    QUOTE {
+    RATE {
         uuid    id PK
         uuid    recordId FK
         string  baseCurrency
-        string  quoteCurrency
-        decimal rate
+        string  counterCurrency
+        decimal value
     }
     LOCATION {
         uuid   id PK

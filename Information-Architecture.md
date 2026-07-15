@@ -83,7 +83,7 @@ Snapshot of a balances for a given date.
 Alternatives: record, snapshot
 
 ### Place
-The institution or physical spot, where `Accounts` are exist.
+The institution or physical spot, where money(or assets) are kept.
 
 Examples: "Bank of America", "MetaMask crypto wallet", "Robinhood trading platform", "Pocket", "Safe behind the painting"
 
